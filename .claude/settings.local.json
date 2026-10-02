@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Program Files\\\\Microsoft SQL Server\\\\Client SDK\\\\ODBC\\\\180\\\\Tools\\\\Binn\\\\SQLCMD.EXE\" -L)"
+    ]
+  }
+}
