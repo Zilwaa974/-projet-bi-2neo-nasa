@@ -4,10 +4,13 @@
 # Dossiers SQL Server
 MSSQL*/
 
+# Clés API / secrets locaux
+.env
+.venv/
+
 # Python
 __pycache__/
 *.pyc
-.env
 
 # Claude Code (paramètres locaux personnels)
 .claude/
@@ -17,6 +20,12 @@ __pycache__/
 *.user
 bin/
 obj/
+
+# Fichiers Power BI / SSIS temporaires
+*.pbix.bak
+
+# Données générées
+exploration/data.json
 
 # Windows
 Thumbs.db
