@@ -1,0 +1,23 @@
+# Données générées (trop lourd pour Git)
+*.csv
+
+# Dossiers SQL Server
+MSSQL*/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Claude Code (paramètres locaux personnels)
+.claude/
+
+# Visual Studio
+.vs/
+*.user
+bin/
+obj/
+
+# Windows
+Thumbs.db
+Desktop.ini
