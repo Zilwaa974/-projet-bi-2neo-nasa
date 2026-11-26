@@ -1,23 +1,19 @@
-# Données générées (trop lourd pour Git)
-*.csv
+# SQL Server system files
+MSSQL17.MSSQLSERVER/
 
-# Dossiers SQL Server
-MSSQL*/
+# Integration Services temp projects
+Integration Services Project test/
 
-# Python
-__pycache__/
-*.pyc
-.env
+# Screenshots
+*.png
+*.jpg
 
-# Claude Code (paramètres locaux personnels)
-.claude/
-
-# Visual Studio
-.vs/
-*.user
+# VS build artifacts
 bin/
 obj/
+*.user
+.vs/
 
-# Windows
-Thumbs.db
-Desktop.ini
+# Python cache
+__pycache__/
+*.pyc
