@@ -64,7 +64,7 @@
           <ConfigurationSetting>
             <Id>NEO BI</Id>
             <Name>NEO BI</Name>
-            <Value xsi:type="xsd:string">Provider=MSOLEDBSQL19.1;Data Source=ZILWAA230;Integrated Security=SSPI;Initial Catalog=NEO_BI</Value>
+            <Value xsi:type="xsd:string">Provider=MSOLEDBSQL19.1;Data Source=localhost\MYSQL_PROJET;Integrated Security=SSPI;Initial Catalog=NEO_BI;Trust Server Certificate=True</Value>
           </ConfigurationSetting>
           <ConfigurationSetting>
             <Id>NEO BI 1</Id>

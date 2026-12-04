@@ -30,3 +30,6 @@ exploration/data.json
 Claude outputs/
 Thumbs.db
 Desktop.ini
+
+# Dossier de tri local (fichiers a supprimer, jamais pousse)
+_A_SUPPRIMER/

@@ -1,15 +1,21 @@
 # Projet BI — NASA NEO
 
-Projet BI 3IA IPSA 2025-2026. Thématique : survols d'objets géocroiseurs (Near Earth Objects), pour appuyer des décisions de surveillance planétaire (voir `Plan de projet BI - NASA NEO.docx`, à la racine du dépôt, pour le détail complet : cas d'usage, matrice du bus décisionnel, schéma en étoile).
+Projet BI 3IA IPSA 2025-2026. Thématique : survols d'objets géocroiseurs (Near Earth Objects), pour appuyer des décisions de surveillance planétaire (voir `01_Documentation/Plan de projet BI - NASA NEO.docx` pour le détail complet : cas d'usage, matrice du bus décisionnel, schéma en étoile).
 
 ## Structure du dépôt
 
 ```
-sql/          -> script de création du schéma SQL Server (schéma en étoile)
-exploration/  -> scripts de test des API et tableau de bord local
-.env.example  -> modèle de configuration (à copier en .env)
-.gitignore    -> exclut .env et les fichiers temporaires du suivi git
+01_Documentation/  -> sujet (99-projet BI.pptx), descriptif, plan de projet, plan d'action, schéma (drawio)
+02_Extraction/     -> fetch_neo.py (API CAD -> neo_close_approaches.csv) et exploration/ (tests API, tableau de bord local)
+03_SQL/            -> create_schema.sql (schéma en étoile) et charger_danger_faits.sql (staging -> Dim_Danger + Fait_Survol)
+04_SSIS/           -> projet SSIS « Système d'aide a la décision » (Dim_Date, Dim_Objet, Stg_Survol depuis le CSV)
+05_SSAS/           -> projet SSAS ProjetMultidimensionnel1 (cube Cube_NEO)
+06_Power_BI/       -> rapport Power BI
+neo_close_approaches.csv -> données extraites (local, exclu de git, lu par SSIS à la racine)
+.env.example       -> modèle de configuration (à copier en .env)
 ```
+
+Chaîne de traitement : `fetch_neo.py` -> CSV -> SSIS (dimensions + staging) -> `charger_danger_faits.sql` -> SQL Server `NEO_BI` -> cube SSAS -> Power BI.
 
 ## 1. Mettre en place le `.env`
 
@@ -35,7 +41,7 @@ pip install requests python-dotenv
 ## 3. Lancer le tableau de bord en direct
 
 ```
-cd exploration
+cd 02_Extraction/exploration
 python launch_dashboard.py
 ```
 
@@ -59,9 +65,9 @@ Laisse la fenêtre du terminal ouverte tant que tu utilises la page. `Ctrl+C` ar
 
 ## 5. Les autres scripts
 
-**`exploration/test_apis.py`** — script de test/exploration des deux API (CAD et NeoWs), utilisé pour valider le format des données avant de construire l'ETL. Pas nécessaire pour faire tourner le tableau de bord, utile pour comprendre d'où viennent les champs.
+**`02_Extraction/exploration/test_apis.py`** — script de test/exploration des deux API (CAD et NeoWs), utilisé pour valider le format des données avant de construire l'ETL. Pas nécessaire pour faire tourner le tableau de bord, utile pour comprendre d'où viennent les champs.
 
-**`sql/create_schema.sql`** — crée le schéma en étoile dans SQL Server (`Dim_Objet`, `Dim_Date`, `Dim_Danger`, `Fait_Survol`). Chaque colonne est commentée avec sa source exacte (API + champ).
+**`03_SQL/create_schema.sql`** — crée le schéma en étoile dans SQL Server (`Dim_Objet`, `Dim_Date`, `Dim_Danger`, `Fait_Survol`). Chaque colonne est commentée avec sa source exacte (API + champ).
 
 ## 6. Points à connaître avant de construire l'ETL
 

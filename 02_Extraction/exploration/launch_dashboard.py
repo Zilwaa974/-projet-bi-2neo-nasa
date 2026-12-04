@@ -32,8 +32,8 @@ import requests
 PORT = 8000
 CAD_URL = "https://ssd-api.jpl.nasa.gov/cad.api"
 
-# neo_close_approaches.csv est a la racine du projet, ce script est dans exploration/
-CSV_PATH = Path(__file__).resolve().parent.parent / "neo_close_approaches.csv"
+# neo_close_approaches.csv est a la racine du projet, ce script est dans 02_Extraction/exploration/
+CSV_PATH = Path(__file__).resolve().parents[2] / "neo_close_approaches.csv"
 
 # champs qu'on renvoie depuis le CSV, dans le meme ordre/sens que l'API CAD
 # pour que le front-end (dashboard_live.html) n'ait pas a distinguer les sources
