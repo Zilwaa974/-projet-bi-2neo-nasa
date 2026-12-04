@@ -18,14 +18,17 @@ obj/
 __pycache__/
 *.pyc
 
-
-
+# Slides de cours et devoirs non lies au projet
+02-*.pptx
+03-*.pptx
+07-*.pptx
+DM_01/
 
 # Secrets et donnees locales
 .env
 .venv/
 *.csv
-exploration/data.json
+**/data.json
 .claude/
 Claude outputs/
 Thumbs.db
