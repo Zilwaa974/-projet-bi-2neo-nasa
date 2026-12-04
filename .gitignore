@@ -21,11 +21,13 @@ __pycache__/
 
 
 
-# Slides de cours (non lies au projet)
+# Slides de cours et devoirs non lies au projet
 02-*.pptx
 03-*.pptx
 07-*.pptx
-"Systeme d'aide a la decision"/
+Systeme d'aide a la decision/
+Système d'aide a la décision/
+DM_01/
 
 # Fichiers TP Power BI non lies au projet NEO
 TP_POWER_BI/TP-1-Visuels-FR.pdf
