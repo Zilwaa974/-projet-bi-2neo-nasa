@@ -1,0 +1,245 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="ca9f8d28-ebaa-4860-864f-51c409c84ff8" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>NEO BI 1</ID>
+  <Name>NEO BI 1</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>NEO BI</DataSourceID>
+  <Schema>
+    <xs:schema id="NEO_x0020_BI_x0020_1" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="NEO_x0020_BI_x0020_1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="712532db-354e-4b71-aa7d-e20ac04d17e2">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Dim_Danger" msprop:DbTableName="Dim_Danger" msprop:FriendlyName="Dim_Danger" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="f4697a3d-4572-4811-bcc1-535b958a873a">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_danger" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_danger" msprop:DbColumnName="id_danger" msprop:design-time-name="e7b2a33a-1247-47fb-8ca3-f6861b4159ad" type="xs:int" />
+                  <xs:element name="est_pha" msprop:FriendlyName="est_pha" msprop:DbColumnName="est_pha" msprop:design-time-name="08c34495-a8b5-450e-a2d1-84e87ad9a46b" type="xs:boolean" />
+                  <xs:element name="tranche_distance" msprop:FriendlyName="tranche_distance" msprop:DbColumnName="tranche_distance" msprop:design-time-name="c6fa79fa-913c-461c-8160-cfba9c1eb9ef">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="tranche_taille" msprop:FriendlyName="tranche_taille" msprop:DbColumnName="tranche_taille" msprop:design-time-name="92d1a8fb-0667-415a-adb6-3c71b0592ddc">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="30" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Date" msprop:DbTableName="Dim_Date" msprop:FriendlyName="Dim_Date" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="709a486d-24bd-495d-83b0-119382bb9d05">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_date" msprop:FriendlyName="id_date" msprop:DbColumnName="id_date" msprop:design-time-name="cac5ea68-07d0-486c-98b2-9716d3ed2988" type="xs:int" />
+                  <xs:element name="date_complete" msprop:FriendlyName="date_complete" msprop:DbColumnName="date_complete" msprop:design-time-name="820df450-dba8-46cd-8b05-c2bd19d7c7e9" type="xs:dateTime" />
+                  <xs:element name="jour" msprop:FriendlyName="jour" msprop:DbColumnName="jour" msprop:design-time-name="ef10f171-aec5-4713-ac89-b678833b7f4a" type="xs:unsignedByte" />
+                  <xs:element name="mois" msprop:FriendlyName="mois" msprop:DbColumnName="mois" msprop:design-time-name="bd2b5738-e9f6-4be9-90bb-0ae1df6afdb0" type="xs:unsignedByte" />
+                  <xs:element name="annee" msprop:FriendlyName="annee" msprop:DbColumnName="annee" msprop:design-time-name="97ad4bb8-baa8-4397-bc75-6f2a18344d50" type="xs:short" />
+                  <xs:element name="trimestre" msprop:FriendlyName="trimestre" msprop:DbColumnName="trimestre" msprop:design-time-name="278abcdc-53b8-4811-9636-0d510b75ed61" type="xs:unsignedByte" />
+                  <xs:element name="jour_semaine" msprop:FriendlyName="jour_semaine" msprop:DbColumnName="jour_semaine" msprop:design-time-name="b1760c8d-805e-4ae4-8493-845754e6bb5c">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Objet" msprop:DbTableName="Dim_Objet" msprop:FriendlyName="Dim_Objet" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="80ee298f-33bd-4038-b16c-306d75a9cc98">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_objet" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_objet" msprop:DbColumnName="id_objet" msprop:design-time-name="7e6a4aff-8682-4f3c-aa23-e30555a52283" type="xs:int" />
+                  <xs:element name="designation" msprop:FriendlyName="designation" msprop:DbColumnName="designation" msprop:design-time-name="32bb60ce-4774-4a3e-aee0-6647b6cdaf80">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="diametre_min_km" msprop:FriendlyName="diametre_min_km" msprop:DbColumnName="diametre_min_km" msprop:design-time-name="4bf930b9-cc34-43a2-a21a-5110c1f11cdf" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="diametre_max_km" msprop:FriendlyName="diametre_max_km" msprop:DbColumnName="diametre_max_km" msprop:design-time-name="ddb8eb55-e4ec-4265-8602-7b07eec59cf0" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="classe_orbitale" msprop:FriendlyName="classe_orbitale" msprop:DbColumnName="classe_orbitale" msprop:design-time-name="508d823b-3ef6-4809-aacf-ac722c44a02a" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="est_connu_diametre" msdata:ReadOnly="true" msprop:FriendlyName="est_connu_diametre" msprop:DbColumnName="est_connu_diametre" msprop:design-time-name="eb672422-ef02-46be-b091-4d98a22fab8a" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Fait_Survol" msprop:DbTableName="Fait_Survol" msprop:FriendlyName="Fait_Survol" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="1623dbf0-0ed1-412c-b24b-ea92494a51d5">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_survol" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_survol" msprop:DbColumnName="id_survol" msprop:design-time-name="eefa9ef9-5c5d-4a2f-8140-d60ef6636ea1" type="xs:long" />
+                  <xs:element name="id_objet" msprop:FriendlyName="id_objet" msprop:DbColumnName="id_objet" msprop:design-time-name="6d450a58-cce2-4e0d-93e2-1112479d6dd7" type="xs:int" />
+                  <xs:element name="id_date" msprop:FriendlyName="id_date" msprop:DbColumnName="id_date" msprop:design-time-name="36bbf027-dece-4301-83f9-13bfed834765" type="xs:int" />
+                  <xs:element name="id_danger" msprop:FriendlyName="id_danger" msprop:DbColumnName="id_danger" msprop:design-time-name="ed715e66-329f-4483-b268-9db535ce608c" type="xs:int" />
+                  <xs:element name="distance_min_ua" msprop:FriendlyName="distance_min_ua" msprop:DbColumnName="distance_min_ua" msprop:design-time-name="336c40b5-ce51-41e6-8976-a327266245d8" type="xs:decimal" />
+                  <xs:element name="distance_min_km" msdata:ReadOnly="true" msprop:FriendlyName="distance_min_km" msprop:DbColumnName="distance_min_km" msprop:design-time-name="f7ee7cfb-2430-474e-b0bb-9414cd0a8d6c" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="vitesse_relative_km_s" msprop:FriendlyName="vitesse_relative_km_s" msprop:DbColumnName="vitesse_relative_km_s" msprop:design-time-name="72b10993-00ad-4faf-9ca7-5e2dc7f88155" type="xs:decimal" />
+                  <xs:element name="magnitude_absolue" msprop:FriendlyName="magnitude_absolue" msprop:DbColumnName="magnitude_absolue" msprop:design-time-name="6887f346-f037-4409-a23c-aecaf73add49" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="source_chargement" msprop:FriendlyName="source_chargement" msprop:DbColumnName="source_chargement" msprop:design-time-name="14394e3d-6bf8-4a53-932a-393b2cbb15cf">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="date_insertion" msprop:FriendlyName="date_insertion" msprop:DbColumnName="date_insertion" msprop:design-time-name="001ae2c0-3cdc-4675-b28c-4a2b2db16314" type="xs:dateTime" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Stg_CAD" msprop:DbTableName="Stg_CAD" msprop:FriendlyName="Stg_CAD" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="42977482-8e09-471a-8826-c9895d3a705c">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_stg_cad" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_stg_cad" msprop:DbColumnName="id_stg_cad" msprop:design-time-name="90c285e8-abf8-4db5-93dc-0b5afb1850ee" type="xs:long" />
+                  <xs:element name="des" msprop:FriendlyName="des" msprop:DbColumnName="des" msprop:design-time-name="e59d1fc2-bcb7-4960-8cb9-9537201647b4">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="fullname" msprop:FriendlyName="fullname" msprop:DbColumnName="fullname" msprop:design-time-name="50295943-9edb-420d-9d91-eb1ccb2691fb" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="orbit_id" msprop:FriendlyName="orbit_id" msprop:DbColumnName="orbit_id" msprop:design-time-name="c8bc73c5-ed1e-4382-a081-56d8f8bc2738" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="cd" msprop:FriendlyName="cd" msprop:DbColumnName="cd" msprop:design-time-name="f8c0201e-33f0-4849-be0c-97d511d52351" type="xs:dateTime" />
+                  <xs:element name="dist" msprop:FriendlyName="dist" msprop:DbColumnName="dist" msprop:design-time-name="49fa72d0-cadd-48c8-ba55-31b4c5ac5146" type="xs:decimal" />
+                  <xs:element name="dist_min" msprop:FriendlyName="dist_min" msprop:DbColumnName="dist_min" msprop:design-time-name="3ac42f1a-3bfa-44f5-861d-ac30070265de" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="dist_max" msprop:FriendlyName="dist_max" msprop:DbColumnName="dist_max" msprop:design-time-name="18b72e5c-229d-4b66-8552-f4f126a53031" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="v_rel" msprop:FriendlyName="v_rel" msprop:DbColumnName="v_rel" msprop:design-time-name="7a7e34c0-c215-4479-a819-fa5daeab335f" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="v_inf" msprop:FriendlyName="v_inf" msprop:DbColumnName="v_inf" msprop:design-time-name="c3d69e60-5d44-413d-a0cc-1c59402d08a4" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="h" msprop:FriendlyName="h" msprop:DbColumnName="h" msprop:design-time-name="b8b52fc7-b9af-4705-ad0f-0fa756526392" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="t_sigma_f" msprop:FriendlyName="t_sigma_f" msprop:DbColumnName="t_sigma_f" msprop:design-time-name="73ea9d5c-533d-4303-ae1d-9caef8b3190b" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="20" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="date_chargement" msprop:FriendlyName="date_chargement" msprop:DbColumnName="date_chargement" msprop:design-time-name="3ad97169-4207-4bcc-b276-018ae28965f5" type="xs:dateTime" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Stg_NeoWs" msprop:DbTableName="Stg_NeoWs" msprop:FriendlyName="Stg_NeoWs" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="570c425b-f177-4c82-aa92-09df87369742">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_stg_neows" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_stg_neows" msprop:DbColumnName="id_stg_neows" msprop:design-time-name="6b0c3ecb-a252-4d2a-a63c-3f8c90ffd79f" type="xs:int" />
+                  <xs:element name="designation" msprop:FriendlyName="designation" msprop:DbColumnName="designation" msprop:design-time-name="8add3da8-b6b7-4658-ad5b-9cbd1ba53495">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="diametre_min_km" msprop:FriendlyName="diametre_min_km" msprop:DbColumnName="diametre_min_km" msprop:design-time-name="29440852-0014-463e-ba25-eeb49decc14d" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="diametre_max_km" msprop:FriendlyName="diametre_max_km" msprop:DbColumnName="diametre_max_km" msprop:design-time-name="f18c4d69-b404-4a53-8f65-14d24243f52b" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="classe_orbitale" msprop:FriendlyName="classe_orbitale" msprop:DbColumnName="classe_orbitale" msprop:design-time-name="99ec0358-a435-493f-9d0c-75a0cce5ff93" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="est_pha" msprop:FriendlyName="est_pha" msprop:DbColumnName="est_pha" msprop:design-time-name="49464d87-08d3-4f4d-af33-36461f3821d1" type="xs:boolean" />
+                  <xs:element name="date_chargement" msprop:FriendlyName="date_chargement" msprop:DbColumnName="date_chargement" msprop:design-time-name="dbb8ba81-299e-4faa-8dea-bb0757419c03" type="xs:dateTime" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Danger" />
+          <xs:field xpath="id_danger" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Date_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Date" />
+          <xs:field xpath="id_date" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Objet_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Objet" />
+          <xs:field xpath="id_objet" />
+        </xs:unique>
+        <xs:unique name="dbo_Fait_Survol_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fait_Survol" />
+          <xs:field xpath="id_survol" />
+        </xs:unique>
+        <xs:unique name="dbo_Stg_CAD_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Stg_CAD" />
+          <xs:field xpath="id_stg_cad" />
+        </xs:unique>
+        <xs:unique name="dbo_Stg_NeoWs_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Stg_NeoWs" />
+          <xs:field xpath="id_stg_neows" />
+        </xs:unique>
+        <xs:keyref name="FK__Fait_Surv__id_ob__5070F446" refer="dbo_Dim_Objet_Constraint1">
+          <xs:selector xpath=".//dbo_Fait_Survol" />
+          <xs:field xpath="id_objet" />
+        </xs:keyref>
+        <xs:keyref name="FK__Fait_Surv__id_da__52593CB8" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Fait_Survol" />
+          <xs:field xpath="id_danger" />
+        </xs:keyref>
+        <xs:keyref name="FK__Fait_Surv__id_da__5165187F" refer="dbo_Dim_Date_Constraint1">
+          <xs:selector xpath=".//dbo_Fait_Survol" />
+          <xs:field xpath="id_date" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <NEO_x0020_BI_x0020_1 xmlns="" />
+  </Schema>
+</DataSourceView>
