@@ -21,6 +21,18 @@ __pycache__/
 
 
 
+# Slides de cours (non lies au projet)
+02-*.pptx
+03-*.pptx
+07-*.pptx
+"Systeme d'aide a la decision"/
+
+# Fichiers TP Power BI non lies au projet NEO
+TP_POWER_BI/TP-1-Visuels-FR.pdf
+TP_POWER_BI/TP-1-Visuels-FR.pptx
+TP_POWER_BI/Visuels.pbix
+TP_POWER_BI/milk.png
+
 # Secrets et donnees locales
 .env
 .venv/
