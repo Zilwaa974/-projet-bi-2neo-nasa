@@ -1,4 +1,4 @@
-﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="2947ac4d-787b-47a1-80f0-aa845cc0efd5" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="b4f09cd0-e110-45db-ad36-61de0a76b6d3" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
   <ID>Cube_NEO</ID>
   <Name>Cube_NEO</Name>
   <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -6,6 +6,121 @@
   <Annotations>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="8" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-212" scrolltop="-24" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="92" x="9102" y="13176" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="01000000900180380100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Objet" left="6336" top="6403" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3669" height="2946" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000550e0000820b0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Objet" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Danger" left="346" top="12455" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3263" height="2240" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000bf0c0000c0080000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Danger" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Date" left="478" top="0" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="3298" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000e20c0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fait_Survol" left="20" top="5698" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3916" height="4357" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004c0f000005110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fait_Survol" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3636" top="7477" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__Fait_Surv__id_ob__5070F446]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="4" sourceattachpoint="18" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6336" y="7876" />
+              <point x="3936" y="7876" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1578" top="9755" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__Fait_Surv__id_da__52593CB8]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="4" sourceattachpoint="4" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1977" y="12455" />
+              <point x="1977" y="11255" />
+              <point x="1978" y="11255" />
+              <point x="1978" y="10055" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1579" top="2799" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__Fait_Surv__id_da__5165187F]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="4" sourceattachpoint="5" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1978" y="3298" />
+              <point x="1978" y="5698" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
@@ -21,15 +136,15 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
-      <Value>0</Value>
+      <Value>-212</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
-      <Value>0</Value>
+      <Value>-24</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
-      <Value>0</Value>
+      <Value>20</Value>
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
@@ -37,106 +152,106 @@
     </Annotation>
     <Annotation>
       <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
-      <Value>100</Value>
+      <Value>92</Value>
     </Annotation>
   </Annotations>
   <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
   <State>Unprocessed</State>
   <Dimensions>
-    <Dimension dwd:design-time-name="232bfea9-70d8-4edf-87f6-ad99e860f474">
+    <Dimension dwd:design-time-name="b8a2115f-18c5-4987-9e70-657a82b79752">
       <ID>Fait Survol</ID>
       <Name>Fait Survol</Name>
       <DimensionID>Fait Survol</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="e7e62c4c-c5c3-44df-a32d-84ada637212c">
+        <Attribute dwd:design-time-name="e2d48d5d-bc5c-4a0f-b012-e93cb3749b87">
           <AttributeID>Id Survol</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="b8057ddb-1f1a-4029-ba59-dc7a391d4dfd">
+        <Attribute dwd:design-time-name="59bd7035-9c8e-471f-b280-031921af44fe">
           <AttributeID>Id Date</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="d0f081bb-f386-400d-a3c4-d1e2e91369c9">
+        <Attribute dwd:design-time-name="edfd8096-38de-49cd-9c49-83dcfb0ccf1c">
           <AttributeID>Id Danger</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="974e24a9-a167-4a23-825f-3d7f7a9a4d72">
+        <Attribute dwd:design-time-name="f90f1794-3958-4174-a7de-669d668ef6cb">
           <AttributeID>Id Objet</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="c89def00-22b5-4e92-ab0c-c41dc0f5f9f3">
+    <Dimension dwd:design-time-name="7c099a01-8a1e-48c1-a29b-ffc5a2ce6fdb">
       <ID>Dim Date</ID>
       <Name>Dim Date</Name>
       <DimensionID>Dim Date</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="79cd08cb-47a1-4c2f-bd27-d60d9085ef34">
+        <Attribute dwd:design-time-name="c7fd4c64-3476-47ef-bd19-2d910cb23935">
           <AttributeID>Id Date</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="314ed418-e6d6-4656-94c3-79446ec8dbca">
+        <Attribute dwd:design-time-name="dbfa6395-081b-49f6-8ada-d051e9b56477">
           <AttributeID>Date Complete</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="54634c15-142d-430d-817b-1ea051c65c68">
+        <Attribute dwd:design-time-name="2fa42b5c-2557-4e5a-b580-b1e395447f8a">
           <AttributeID>Jour</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="a6894ca6-cf1a-45a5-b1ce-a4a65768d707">
+        <Attribute dwd:design-time-name="a2678301-d5a2-41ad-9551-81b4291ac65d">
           <AttributeID>Mois</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="1ed84ac4-ce63-4b9f-bc07-785b898a9f72">
+        <Attribute dwd:design-time-name="fef9497d-fecb-4e4c-bc94-dbb01f23c8e6">
           <AttributeID>Annee</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="209ea3bc-b573-4fef-87e6-dd4cbac9e009">
+        <Attribute dwd:design-time-name="04c59621-4060-43c2-ac7e-5bce5ff2fb06">
           <AttributeID>Trimestre</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="9e5bd804-571f-4ac0-9b28-2525e712c412">
+        <Attribute dwd:design-time-name="76a37bbd-729c-4ad4-8aa5-de49a9070da3">
           <AttributeID>Jour Semaine</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="e0dd7f6d-4cc4-4366-ad63-a4c999a4f043">
+    <Dimension dwd:design-time-name="cefa19f0-a468-4497-a9d2-799a477c6492">
       <ID>Dim Danger</ID>
       <Name>Dim Danger</Name>
       <DimensionID>Dim Danger</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="1ff7871f-48d7-4e6d-a485-e46bf01d504b">
+        <Attribute dwd:design-time-name="80ed0133-c49b-44ad-b164-a074dbaad8e8">
           <AttributeID>Id Danger</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="fe158265-ca75-407e-8094-d3027a5bbb73">
+        <Attribute dwd:design-time-name="ccfe3646-01f5-4635-9196-83a959d0688e">
           <AttributeID>Est Pha</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="942e0bd4-2d34-4a4e-aaf8-4686f0450233">
+        <Attribute dwd:design-time-name="98f6de5a-8e45-4dac-a5ea-323411c39342">
           <AttributeID>Tranche Distance</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="3508f696-51bc-469f-b175-9396091f4961">
+        <Attribute dwd:design-time-name="01e6dcdf-4279-4519-abbf-d08092c5b9a1">
           <AttributeID>Tranche Taille</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
-    <Dimension dwd:design-time-name="61320bc2-9aa4-4a6c-80d4-73597299db9a">
+    <Dimension dwd:design-time-name="0a099018-2ded-49ea-b568-6157ddcef200">
       <ID>Dim Objet</ID>
       <Name>Dim Objet</Name>
       <DimensionID>Dim Objet</DimensionID>
       <Attributes>
-        <Attribute dwd:design-time-name="7b74e7ad-7631-4c33-85a9-563f3a791098">
+        <Attribute dwd:design-time-name="e28339ad-478c-4648-a48d-c462a52ccfc6">
           <AttributeID>Id Objet</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="bb05e0a7-a9ca-4210-9b1a-58fd4e81bf6d">
+        <Attribute dwd:design-time-name="71f12c2a-275d-4904-853d-fd5e3f27c90a">
           <AttributeID>Designation</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="c4f0af14-c6db-4da2-ae07-771e67f6c03f">
+        <Attribute dwd:design-time-name="25ff42a3-a95b-499c-ade4-4288210a700d">
           <AttributeID>Diametre Min Km</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="e284ab6b-ce0a-4cba-a491-0a45715ac39c">
+        <Attribute dwd:design-time-name="3e219e1d-bbfb-4053-bd45-bd660a1921aa">
           <AttributeID>Diametre Max Km</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="ba8b9b6a-1c97-4064-a081-fc9b7311718a">
+        <Attribute dwd:design-time-name="bf90ca27-8d99-4e98-82f0-a1fb451f342e">
           <AttributeID>Classe Orbitale</AttributeID>
         </Attribute>
-        <Attribute dwd:design-time-name="dd4f869a-815a-4e00-a27d-4999a5f3789d">
+        <Attribute dwd:design-time-name="80cd527b-8b64-4492-9e5e-79e28bf0fa20">
           <AttributeID>Est Connu Diametre</AttributeID>
         </Attribute>
       </Attributes>
     </Dimension>
   </Dimensions>
   <MeasureGroups>
-    <MeasureGroup dwd:design-time-name="7bbaaa58-d71f-466f-b28c-2a0ad8128d02">
+    <MeasureGroup dwd:design-time-name="8a36df97-c6f2-483e-93ba-629fbfe889e9">
       <ID>Fait Survol</ID>
       <Name>Fait Survol</Name>
       <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
@@ -144,59 +259,75 @@
       <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
       <State>Unprocessed</State>
       <Measures>
-        <Measure dwd:design-time-name="78f81096-1f43-42ea-a33a-6e8f9dd577c9">
+        <Measure dwd:design-time-name="75667d50-12bb-4697-9eb0-003ad61a9f76">
           <ID>Distance Min Ua</ID>
           <Name>Distance Min Ua</Name>
-          <Source dwd:design-time-name="c03930c8-3e6f-4b18-8f46-92ee2e13b47c">
+          <Source dwd:design-time-name="6fdd7bdb-879a-4025-bab7-0a399bda8960">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="c663e1c9-1c12-4c17-a391-20adb3ff705f">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="57768a90-f64e-4884-ac66-164f998c4739">
               <TableID>dbo_Fait_Survol</TableID>
               <ColumnID>distance_min_ua</ColumnID>
             </Source>
           </Source>
+          <Visible>false</Visible>
         </Measure>
-        <Measure dwd:design-time-name="6f8facef-d3c6-467f-b86f-468e00c7369e">
+        <Measure dwd:design-time-name="aae9d6e7-60a0-4d16-907b-41bd7c5761f1">
           <ID>Distance Min Km</ID>
           <Name>Distance Min Km</Name>
-          <Source dwd:design-time-name="c8f7f332-dde4-4deb-a8cb-6056aac0f2fd">
+          <Source dwd:design-time-name="7c00e8f8-8d5a-41b8-b26e-643dc0958aa1">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="51caa217-8434-4a54-a1ad-b9a15facaa6f">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1dbbe54e-bd06-4b02-9131-7c881aad84a6">
               <TableID>dbo_Fait_Survol</TableID>
               <ColumnID>distance_min_km</ColumnID>
             </Source>
           </Source>
+          <Visible>false</Visible>
         </Measure>
-        <Measure dwd:design-time-name="c52b9dff-96e6-43a1-b425-cf5a966db3f5">
+        <Measure dwd:design-time-name="acc65641-4103-48c2-a82b-3d74fa1fdf28">
           <ID>Vitesse Relative Km S</ID>
           <Name>Vitesse Relative Km S</Name>
-          <Source dwd:design-time-name="abf7ea96-6054-4d6a-99aa-f237077ea5d0">
+          <Source dwd:design-time-name="0903d895-5e62-4c78-92b0-cb048007711c">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="8203ebd8-ce81-4cf9-81a4-80a50484bb78">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8769c812-5456-4467-99fa-48caf3af3964">
               <TableID>dbo_Fait_Survol</TableID>
               <ColumnID>vitesse_relative_km_s</ColumnID>
             </Source>
           </Source>
+          <Visible>false</Visible>
         </Measure>
-        <Measure dwd:design-time-name="bf2d6d0e-d3fa-49b4-a653-92c07f779234">
+        <Measure dwd:design-time-name="df4a9785-1e62-41b7-885b-a023e8a7d5ee">
           <ID>Magnitude Absolue</ID>
           <Name>Magnitude Absolue</Name>
-          <Source dwd:design-time-name="80aefe5f-381a-4c49-9110-d255e1c924f9">
+          <Source dwd:design-time-name="617bd832-8148-488e-823a-c875ea72c7ad">
             <DataType>Double</DataType>
-            <Source xsi:type="ColumnBinding" dwd:design-time-name="3c901244-3436-4a74-98d5-aa093a7e2712">
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="84ee40b7-693a-459e-8cf9-8b759e43d435">
               <TableID>dbo_Fait_Survol</TableID>
               <ColumnID>magnitude_absolue</ColumnID>
             </Source>
           </Source>
+          <Visible>false</Visible>
         </Measure>
-        <Measure dwd:design-time-name="b3aca52d-8310-4a42-a084-be55559ec9b9">
+        <Measure dwd:design-time-name="b8987b78-ae6e-4e89-b4ba-693ee479869f">
           <ID>Fait Survol Nombre</ID>
           <Name>Fait Survol Nombre</Name>
           <AggregateFunction>Count</AggregateFunction>
-          <Source dwd:design-time-name="45336e81-3c52-42d9-a393-bd10da723680">
+          <Source dwd:design-time-name="041bf20e-57f5-4bf8-ab1f-8690e1a3cb75">
             <DataType>Integer</DataType>
             <DataSize>4</DataSize>
-            <Source xsi:type="RowBinding" dwd:design-time-name="dc578481-6adc-420e-b610-90d3ca96e008">
+            <Source xsi:type="RowBinding" dwd:design-time-name="491d4459-7987-4498-97dc-d837d7784ac9">
               <TableID>dbo_Fait_Survol</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="366d61c8-5421-443c-ad08-af2ab89c7d45">
+          <ID>Minimum Distance Min Km</ID>
+          <Name>Survol le plus proche km</Name>
+          <AggregateFunction>Min</AggregateFunction>
+          <Source dwd:design-time-name="a5e2733a-023b-4d83-913a-c2e6f48688c5">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="8dbca435-6a59-4341-a997-860882f8a2f5">
+              <TableID>dbo_Fait_Survol</TableID>
+              <ColumnID>distance_min_km</ColumnID>
             </Source>
           </Source>
         </Measure>
@@ -204,15 +335,15 @@
       <StorageMode>Molap</StorageMode>
       <ProcessingMode>Regular</ProcessingMode>
       <Dimensions>
-        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="534f288c-072b-4fc3-8b9c-14b189909ce1">
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="e3338efb-39f2-4b46-a559-cb0fc32a2992">
           <CubeDimensionID>Fait Survol</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="48e5b72f-fcdc-4e71-ab5c-0c1c1aaa75b7">
+            <Attribute dwd:design-time-name="e59d7526-c66e-4ad1-9678-ebfaddaa1744">
               <AttributeID>Id Survol</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="2ef9d145-0074-4758-a204-4410dad50df9">
+                <KeyColumn dwd:design-time-name="50ecae4c-26ce-4faa-8332-0c334bfad7ec">
                   <DataType>BigInt</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d4ed6c97-dce5-4765-8f8e-ef17267c4cd2">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bc7f25fc-8bce-4b8a-b6f9-ce56d3b4a229">
                     <TableID>dbo_Fait_Survol</TableID>
                     <ColumnID>id_survol</ColumnID>
                   </Source>
@@ -222,15 +353,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fb7754b9-71b8-4070-bf4a-abaa8515c006">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="854fff24-1b5f-42e8-a62d-fa8fa63244b9">
           <CubeDimensionID>Dim Date</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="460e0d58-2bef-4a2f-839a-a3282a925367">
+            <Attribute dwd:design-time-name="2de2ee9f-6bac-4b80-a23d-31a926db2b0d">
               <AttributeID>Id Date</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="7e6ed19a-0738-4eb4-a187-5d2f26027260">
+                <KeyColumn dwd:design-time-name="9c3c1034-aa2f-4b51-be33-07fe999e4556">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bd8cd454-fd75-4376-ae60-6d7dfb5d357c">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4aeb74ef-58b6-4744-84b7-b4a2488e9524">
                     <TableID>dbo_Fait_Survol</TableID>
                     <ColumnID>id_date</ColumnID>
                   </Source>
@@ -240,15 +371,15 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c93d0a9b-e004-40dd-8ce2-491384a16259">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d9b6e466-9b7f-4ffb-b0d4-f0bc5d6a6307">
           <CubeDimensionID>Dim Danger</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="26c1c111-fc1d-4ba8-a6d9-d521550f9968">
+            <Attribute dwd:design-time-name="b83fca68-0a7d-49b0-9f81-f904345d480f">
               <AttributeID>Id Danger</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="2440574a-6799-413e-b931-7fb2b424c7cf">
+                <KeyColumn dwd:design-time-name="aad95dfe-97b9-46a7-9e45-0d6817a997c1">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d08ee7b7-be0f-4c11-84f8-f07cd143ffa8">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="54d9cef6-c216-447e-99fc-a7599fe5fa52">
                     <TableID>dbo_Fait_Survol</TableID>
                     <ColumnID>id_danger</ColumnID>
                   </Source>
@@ -258,15 +389,115 @@
             </Attribute>
           </Attributes>
         </Dimension>
-        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="12573c95-c508-450f-a391-5293706f909d">
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7ea15e07-6be9-4e61-983e-756837991a2f">
           <CubeDimensionID>Dim Objet</CubeDimensionID>
           <Attributes>
-            <Attribute dwd:design-time-name="9398713a-e870-4f5e-959d-e1fee43463e5">
+            <Attribute dwd:design-time-name="c0bfbab9-8b28-47fb-ba79-cec30e3bec1e">
               <AttributeID>Id Objet</AttributeID>
               <KeyColumns>
-                <KeyColumn dwd:design-time-name="10146100-e1d1-45d8-9428-8e499bf9cebc">
+                <KeyColumn dwd:design-time-name="1d7cf4d5-2753-4722-98d9-31fbfbec578e">
                   <DataType>Integer</DataType>
-                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3fef26a9-9a48-4d0c-91da-6b2083569e3c">
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="24f6ccc4-05b0-40a7-bf13-9593edef4e29">
+                    <TableID>dbo_Fait_Survol</TableID>
+                    <ColumnID>id_objet</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="a75be54b-017a-4c4a-b499-1520779703b8">
+      <ID>Fait Survol 1</ID>
+      <Name>Fait Survol 1</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="3bcb3dd3-ece2-4222-a138-74dbbf8ec872">
+          <ID>Id Objet Distinct Count</ID>
+          <Name>Nb objets</Name>
+          <AggregateFunction>DistinctCount</AggregateFunction>
+          <DataType>Integer</DataType>
+          <Source dwd:design-time-name="cc97233a-e639-4888-91ab-f6896bbd4d8d">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="254a85fa-573b-4fbe-918f-d891e3176a9e">
+              <TableID>dbo_Fait_Survol</TableID>
+              <ColumnID>id_objet</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="caff512d-9106-454b-a192-d0edeb1c66d0">
+          <CubeDimensionID>Fait Survol</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1b7a858f-fe6f-4ec9-9dad-10c0cc7f5c37">
+              <AttributeID>Id Survol</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e3d28442-46cf-4a59-9ced-ddd6e21f4cfe">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4205a4d8-89ff-4fd4-a1d0-8a374925b765">
+                    <TableID>dbo_Fait_Survol</TableID>
+                    <ColumnID>id_survol</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="daec084f-8d16-4203-bff3-98b1bc57345f">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="379cd524-9e41-4d1e-8724-35281ee4f532">
+              <AttributeID>Id Date</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6abb3a13-3c49-4c08-8b86-694a3361e305">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="2c240759-463b-4d37-b403-ff5c24c0af45">
+                    <TableID>dbo_Fait_Survol</TableID>
+                    <ColumnID>id_date</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="6438551d-5f81-4a95-b11c-18ad0701243a">
+          <CubeDimensionID>Dim Danger</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e5215c14-1c96-4c61-b0fd-a61e7746fc02">
+              <AttributeID>Id Danger</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8310269a-7e45-44f8-877f-9fd973a404ae">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e382c01b-aa2f-4c2b-80ce-7aa368dd7d8f">
+                    <TableID>dbo_Fait_Survol</TableID>
+                    <ColumnID>id_danger</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3a16f2d0-93c0-4a2c-beb3-d54e670b175d">
+          <CubeDimensionID>Dim Objet</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0b4942e9-63c8-4503-a926-89d578b856b6">
+              <AttributeID>Id Objet</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4bb3e097-487c-4aa0-a649-03ff9ee56cd2">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="cee3b203-16a4-44cc-8e5b-3ff23fb14eca">
                     <TableID>dbo_Fait_Survol</TableID>
                     <ColumnID>id_objet</ColumnID>
                   </Source>
@@ -280,7 +511,41 @@
       <Partitions />
     </MeasureGroup>
   </MeasureGroups>
-  <Source dwd:design-time-name="1154d496-6a41-4d62-9aea-b807f3dc2131">
+  <Source dwd:design-time-name="efabc342-2777-4e48-a1de-896df4852665">
     <DataSourceViewID>NEO BI 1</DataSourceViewID>
   </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="09326677-0312-4750-ab29-a35eb46bbdc2">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+La commande CALCULATE contrôle l'agrégation des cellules feuilles dans le cube.
+Si la commande CALCULATE est supprimée ou modifiée, les données au sein du cube sont affectées.
+Vous devez modifier cette commande uniquement si vous spécifiez manuellement la façon dont le cube est agrégé.
+*/
+CALCULATE; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Distance moyenne km]
+ AS [Measures].[Distance Min Km] / [Measures].[Fait Survol Nombre], 
+FORMAT_STRING = "#,##0", 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Fait Survol'  ; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Vitesse moyenne km s]
+ AS [Measures].[Vitesse Relative Km S] / [Measures].[Fait Survol Nombre], 
+FORMAT_STRING = "#,##0.00", 
+VISIBLE = 1  ; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Survols PHA]
+ AS ([Measures].[Fait Survol Nombre],[Dim Danger].[Est Pha].&amp;[True]), 
+FORMAT_STRING = "#,##0", 
+VISIBLE = 1  ; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Part survols PHA]
+ AS IIF([Measures].[Fait Survol Nombre] = 0, NULL, [Measures].[Survols PHA] / [Measures].[Fait Survol Nombre]), 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1  ; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
 </Cube>
