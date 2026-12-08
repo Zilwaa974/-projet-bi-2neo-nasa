@@ -5,7 +5,7 @@ Projet BI 3IA IPSA 2025-2026. Thématique : survols d'objets géocroiseurs (Near
 ## Structure du dépôt
 
 ```
-01_Documentation/  -> sujet (99-projet BI.pptx), descriptif, plan de projet, plan d'action, schéma (drawio)
+01_Documentation/  -> sujet (99-projet BI.pptx), descriptif, plan de projet (version finale : cas d'usage, matrice du bus, grille de décision, nettoyage, retex), schéma en étoile (drawio)
 02_Extraction/     -> fetch_neo.py (API CAD -> neo_close_approaches.csv) et exploration/ (tests API, tableau de bord local)
 03_SQL/            -> create_schema.sql (schéma en étoile) et charger_danger_faits.sql (staging -> Dim_Danger + Fait_Survol)
 04_SSIS/           -> projet SSIS « Système d'aide a la décision » (Dim_Date, Dim_Objet, Stg_Survol depuis le CSV)
@@ -19,7 +19,7 @@ Chaîne de traitement : `fetch_neo.py` -> CSV -> SSIS (dimensions + staging) -> 
 
 ## 1. Mettre en place le `.env`
 
-Chaque membre du groupe a besoin de sa propre clé API NeoWs pour certains scripts. Cette clé ne doit **jamais** être commitée sur GitHub.
+Chaque membre du groupe a besoin de sa propre clé API NeoWs pour `02_Extraction/exploration/test_apis.py` (le reste de la chaîne n'en a pas besoin). Cette clé ne doit **jamais** être commitée sur GitHub.
 
 1. Va sur [api.nasa.gov](https://api.nasa.gov), remplis le formulaire (nom + email) — la clé s'affiche instantanément, gratuite, aucune carte bancaire.
 2. À la racine du dépôt, copie `.env.example` en `.env` :
@@ -69,8 +69,19 @@ Laisse la fenêtre du terminal ouverte tant que tu utilises la page. `Ctrl+C` ar
 
 **`03_SQL/create_schema.sql`** — crée le schéma en étoile dans SQL Server (`Dim_Objet`, `Dim_Date`, `Dim_Danger`, `Fait_Survol`). Chaque colonne est commentée avec sa source exacte (API + champ).
 
-## 6. Points à connaître avant de construire l'ETL
+## 6. Relancer toute la chaîne (SQL Server → SSIS → SSAS → Power BI)
 
-- **CAD ne fournit pas le diamètre ni la dangerosité (PHA).** Ces deux informations viennent de NeoWs (`browse`), jointes sur `designation = des` — règle validée par un test direct (433 Eros donne `433` des deux côtés).
-- **Un seul flux de faits.** CAD couvre 1900 à 2100 dans le même format pour l'historique et l'incrémental (en rejouant l'appel avec un `date-min` glissant) — NeoWs `feed` n'est pas utilisé pour les faits, sa structure JSON imbriquée n'apportait rien.
-- **CORS.** Aucune des deux API n'autorise les appels directs depuis un navigateur. Toute page qui a besoin de données fraîches doit passer par un petit serveur (comme `launch_dashboard.py`), jamais par un `fetch()` direct côté client.
+1. **Extraction** : `python 02_Extraction/fetch_neo.py` (lancé depuis la racine) génère `neo_close_approaches.csv` à la racine (72 671 survols, 1990-2026, distance ≤ 0,2 UA).
+2. **Schéma** : exécuter `03_SQL/create_schema.sql` dans SSMS (instance `localhost\MYSQL_PROJET`, base `NEO_BI`).
+3. **Staging** : exécuter la **partie 0** de `03_SQL/charger_danger_faits.sql` (crée `Stg_Survol`).
+4. **SSIS** : ouvrir `04_SSIS/.../Système d'aide a la décision.slnx`, exécuter les flux `Charger Dim_Date`, `Charger Dim_Objet` et `Charger Stg_Survol` (vérifier le chemin du CSV dans le gestionnaire de connexions de fichiers plats).
+5. **Transformation** : exécuter les **parties 1 à 4** de `03_SQL/charger_danger_faits.sql` (diamètres, `Dim_Danger`, `Fait_Survol`) ; les requêtes de vérification à la fin doivent donner 72 671.
+6. **SSAS** : ouvrir `05_SSAS/ProjetMultidimensionnel1/ProjetMultidimensionnel1.slnx`, vérifier la source de données `NEO BI.ds` (serveur `localhost\MYSQL_PROJET`, *Trust Server Certificate* = True), puis **Déployer** vers l'instance Analysis Services `localhost`. Le compte `NT SERVICE\MSSQLServerOLAPService` doit avoir `db_datareader` sur `NEO_BI`.
+7. **Power BI** : ouvrir `06_Power_BI/POWER_BI_NEO.pbix` (connexion directe au cube `Cube_NEO` sur `localhost`).
+
+## 7. Choix et limites à connaître
+
+- **Une seule source : CAD.** Elle ne fournit ni diamètre ni statut PHA. Le **diamètre** est estimé depuis la magnitude `h` (D = 1329/√albédo × 10^(−h/5), albédo 0,25 et 0,05 : même convention que NeoWs). Un objet est **PHA** s'il a au moins un survol à ≤ 0,05 UA avec `h` ≤ 22 (condition suffisante du critère officiel MOID ≤ 0,05 UA ; un PHA jamais passé aussi près entre 1990 et 2026 n'est pas détecté).
+- **Dates** : `cd` est chargé en texte puis converti avec un format explicite (`TRY_CONVERT(DATE, …, 23)`), car un `CAST` en `DATETIME` sur un serveur en français inverse jour et mois.
+- **Lecture des résultats** : la hausse des survols depuis 2005 reflète surtout les progrès de la détection (les survols d'objets PHA restent stables) ; 2026 ne contient que les passages prévus d'objets déjà connus.
+- **Documentation complète** (cas d'usage, matrice du bus, grille de décision, nettoyage, retour d'expérience) : `01_Documentation/Plan de projet BI - NASA NEO.docx` ; schéma : `01_Documentation/schema_etoile_NEO.drawio`.
